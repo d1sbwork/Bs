@@ -1,0 +1,6 @@
+{
+  "name": "Standoff 2 Lobby & Training Arena",
+  "description": "A practice and matchmaking portal for Standoff 2, with interactive Cybershock-style aim trainers, lobby coordination, and an admin whitelisting system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
